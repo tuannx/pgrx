@@ -357,7 +357,7 @@ dependencies = [
 
 [[package]]
 name = "cargo-pgrx"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "arx-pack",
  "cargo_metadata",
@@ -1882,7 +1882,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "bitflags",
  "libc",
@@ -1898,7 +1898,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-bench"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "criterion",
  "oorandom",
@@ -1909,7 +1909,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-bindgen"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "bindgen",
  "eyre",
@@ -1928,7 +1928,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-c-macros"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "bindgen",
  "clang",
@@ -1950,7 +1950,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-ci"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "ar",
  "cargo_metadata",
@@ -1964,7 +1964,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-macros"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "pgrx-sql-entity-graph",
  "proc-macro2",
@@ -1975,7 +1975,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-pg-config"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "codepage",
  "encoding_rs",
@@ -1990,7 +1990,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-pg-sys"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "cee-scape",
  "libc",
@@ -2006,7 +2006,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-sql-entity-graph"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "criterion",
  "eyre",
@@ -2018,7 +2018,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-tests"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "eyre",
  "libc",
@@ -2038,7 +2038,7 @@ dependencies = [
 
 [[package]]
 name = "pgrx-unit-tests"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "eyre",
  "libc",
